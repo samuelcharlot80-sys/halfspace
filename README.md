@@ -50,6 +50,6 @@ Halfspace makes no internet connection, has no account and collects nothing. It 
 
 ## Credits
 
-The score is calibrated against the published results of FM Scout's FM27 tactic tests, and the style presets, instruction names and the instructions each role allows were taken from FM27 tactics on FM Scout's tactic analyser.
+The score is calibrated against the published results of FM Scout's FM27 tactic tests, and the style presets, instruction names and the instructions each role allows were taken from FM27.
 
 Unofficial fan project. Football Manager is a trademark of Sports Interactive and SEGA, and Halfspace is not affiliated with or endorsed by them.
