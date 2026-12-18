@@ -10,15 +10,17 @@ It works fully offline, needs no account and never touches your save.
 
 ## Download
 
-Get the latest version from the **[Releases page](https://github.com/samuelcharlot80-sys/halfspace/releases/latest)**.
+Click a file to download it. No GitHub account needed.
 
-| File | For |
+| Download | For |
 | --- | --- |
-| `Halfspace-Setup-1.1.0.exe` | Windows 10 and 11, installer |
-| `Halfspace-Portable-1.1.0.exe` | Windows 10 and 11, no install |
-| `Halfspace-1.1.0.AppImage` | Linux x64, any distro |
-| `halfspace_1.1.0_amd64.deb` | Debian, Ubuntu, Mint |
-| `Halfspace-1.1.0.apk` | Android 6.0 or newer |
+| **[Windows installer (.exe, 111 MB)](https://github.com/samuelcharlot80-sys/halfspace/releases/latest/download/Halfspace-Setup-1.1.0.exe)** | Windows 10 and 11 |
+| **[Windows portable (.exe, 106 MB)](https://github.com/samuelcharlot80-sys/halfspace/releases/latest/download/Halfspace-Portable-1.1.0.exe)** | Windows 10 and 11, no install |
+| **[Linux AppImage (121 MB)](https://github.com/samuelcharlot80-sys/halfspace/releases/latest/download/Halfspace-1.1.0.AppImage)** | Linux x64, any distro |
+| **[Linux .deb (97 MB)](https://github.com/samuelcharlot80-sys/halfspace/releases/latest/download/halfspace_1.1.0_amd64.deb)** | Debian, Ubuntu, Mint |
+| **[Android APK (3.7 MB)](https://github.com/samuelcharlot80-sys/halfspace/releases/latest/download/Halfspace-1.1.0.apk)** | Android 6.0 or newer |
+
+All files and checksums are on the [Releases page](https://github.com/samuelcharlot80-sys/halfspace/releases/latest).
 
 There is no Mac or iPhone version yet.
 
